@@ -1,6 +1,6 @@
 # 下载并安装git包
-# 安装参考：https://git-scm.com/download/win
-# 常见操作：https://zhuanlan.zhihu.com/p/441028705（仅参考本地库管理部分，远程GitHub库管理参考下述步骤）
+## 安装参考：https://git-scm.com/download/win
+## 常见操作：https://zhuanlan.zhihu.com/p/441028705（仅参考本地库管理部分，远程GitHub库管理参考下述步骤）
 
 # 安装git安装包之后，执行如下命令生成GitHub密钥
 # 参考：https://docs.github.com/cn/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
